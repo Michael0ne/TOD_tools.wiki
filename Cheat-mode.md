@@ -15,5 +15,5 @@ _F5_ - to toggle god mode.
 _F6_ - to toggle infinite ammo.
 _F7_ - to add combo moves.
 
-![](https://imgur.com/6w1KVju)
-![](https://imgur.com/dYiEg4R)
+![](https://i.imgur.com/dYiEg4R.jpg)
+![](https://i.imgur.com/6w1KVju.jpg)
