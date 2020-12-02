@@ -14,3 +14,6 @@ _F1_ - to toggle flying mode. When in this mode, use W/S to ascend/descend chara
 _F5_ - to toggle god mode.
 _F6_ - to toggle infinite ammo.
 _F7_ - to add combo moves.
+
+![](https://imgur.com/6w1KVju)
+![](https://imgur.com/dYiEg4R)
